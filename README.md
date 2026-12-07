@@ -1,4 +1,6 @@
 # WolfBot
+> **Canonical remote**: `http://100.109.222.14:3005/jordan/WolfBot.git` — self-hosted Gitea on the `homelab-dell` node (tailnet only). Historical origin: `github.com/jordanlanch/WolfBot`.
+
 This is the source of the Crypto currency trading bot running on: https://wolfbot.org
 
 It is written in TypeScript for NodeJS + MongoDB.
